@@ -5609,6 +5609,97 @@ class AppLocalizationsAr extends AppLocalizations {
   @override
   String get learningDbLoadFailed =>
       'تعذّر تحميل جهاز التحكم من قاعدة البيانات.';
+
+  @override
+  String get predefinedRemotesTitle => 'أجهزة تحكم جاهزة';
+
+  @override
+  String get predefinedRemotesSubtitle =>
+      'ابدأ بجهاز تحكم جاهز بدل إنشاء واحد من الصفر';
+
+  @override
+  String get predefinedRemoteMitsubishiAcName => 'مكيف Mitsubishi Electric';
+
+  @override
+  String get predefinedRemoteMitsubishiAcDescription =>
+      'جهاز تحكم PAR-FA32MA · بروتوكول Mitsubishi136';
+
+  @override
+  String get acModeLabel => 'الوضع';
+
+  @override
+  String get acModeAuto => 'تلقائي';
+
+  @override
+  String get acModeCool => 'تبريد';
+
+  @override
+  String get acModeHeat => 'تدفئة';
+
+  @override
+  String get acModeDry => 'تجفيف';
+
+  @override
+  String get acModeFan => 'مروحة';
+
+  @override
+  String get acTemperatureLabel => 'درجة الحرارة';
+
+  @override
+  String acTemperatureValue(Object value) {
+    return '$value °م';
+  }
+
+  @override
+  String get acTemperatureDown => 'خفض درجة الحرارة';
+
+  @override
+  String get acTemperatureUp => 'رفع درجة الحرارة';
+
+  @override
+  String get acFanSpeedLabel => 'سرعة المروحة';
+
+  @override
+  String get acFanQuiet => 'صامت';
+
+  @override
+  String get acFanLow => 'منخفض';
+
+  @override
+  String get acFanMedium => 'متوسط';
+
+  @override
+  String get acFanMax => 'أقصى';
+
+  @override
+  String get acSwingVLabel => 'التوجيه الرأسي';
+
+  @override
+  String get acSwingLowest => 'الأدنى';
+
+  @override
+  String get acSwingLow => 'منخفض';
+
+  @override
+  String get acSwingHigh => 'مرتفع';
+
+  @override
+  String get acSwingHighest => 'الأعلى';
+
+  @override
+  String get acSwingAuto => 'تلقائي';
+
+  @override
+  String get acPowerOn => 'تشغيل';
+
+  @override
+  String get acPowerOff => 'إيقاف';
+
+  @override
+  String get acSendsFullStateHint => 'كل نقرة ترسل حالة المكيف كاملة';
+
+  @override
+  String get acProtocolBadge => 'Mitsubishi136 · 38 kHz';
 }
 
 /// The translations for Arabic, as used in Egypt (`ar_EG`).
@@ -11214,4 +11305,95 @@ class AppLocalizationsArEg extends AppLocalizationsAr {
 
   @override
   String get learningDbLoadFailed => 'مقدرناش نحمّل الريموت من قاعدة البيانات.';
+
+  @override
+  String get predefinedRemotesTitle => 'أجهزة تحكم جاهزة';
+
+  @override
+  String get predefinedRemotesSubtitle =>
+      'ابدأ بجهاز تحكم جاهز بدل إنشاء واحد من الصفر';
+
+  @override
+  String get predefinedRemoteMitsubishiAcName => 'مكيف Mitsubishi Electric';
+
+  @override
+  String get predefinedRemoteMitsubishiAcDescription =>
+      'جهاز تحكم PAR-FA32MA · بروتوكول Mitsubishi136';
+
+  @override
+  String get acModeLabel => 'الوضع';
+
+  @override
+  String get acModeAuto => 'تلقائي';
+
+  @override
+  String get acModeCool => 'تبريد';
+
+  @override
+  String get acModeHeat => 'تدفئة';
+
+  @override
+  String get acModeDry => 'تجفيف';
+
+  @override
+  String get acModeFan => 'مروحة';
+
+  @override
+  String get acTemperatureLabel => 'درجة الحرارة';
+
+  @override
+  String acTemperatureValue(Object value) {
+    return '$value °م';
+  }
+
+  @override
+  String get acTemperatureDown => 'خفض درجة الحرارة';
+
+  @override
+  String get acTemperatureUp => 'رفع درجة الحرارة';
+
+  @override
+  String get acFanSpeedLabel => 'سرعة المروحة';
+
+  @override
+  String get acFanQuiet => 'صامت';
+
+  @override
+  String get acFanLow => 'منخفض';
+
+  @override
+  String get acFanMedium => 'متوسط';
+
+  @override
+  String get acFanMax => 'أقصى';
+
+  @override
+  String get acSwingVLabel => 'التوجيه الرأسي';
+
+  @override
+  String get acSwingLowest => 'الأدنى';
+
+  @override
+  String get acSwingLow => 'منخفض';
+
+  @override
+  String get acSwingHigh => 'مرتفع';
+
+  @override
+  String get acSwingHighest => 'الأعلى';
+
+  @override
+  String get acSwingAuto => 'تلقائي';
+
+  @override
+  String get acPowerOn => 'تشغيل';
+
+  @override
+  String get acPowerOff => 'إيقاف';
+
+  @override
+  String get acSendsFullStateHint => 'كل نقرة ترسل حالة المكيف كاملة';
+
+  @override
+  String get acProtocolBadge => 'Mitsubishi136 · 38 kHz';
 }

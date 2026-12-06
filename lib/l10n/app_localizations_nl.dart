@@ -5688,4 +5688,96 @@ class AppLocalizationsNl extends AppLocalizations {
   @override
   String get learningDbLoadFailed =>
       'Kan de afstandsbediening niet uit de database laden.';
+
+  @override
+  String get predefinedRemotesTitle => 'Vooraf ingestelde afstandsbedieningen';
+
+  @override
+  String get predefinedRemotesSubtitle =>
+      'Begin met een kant-en-klare afstandsbediening in plaats van er een vanaf nul te maken';
+
+  @override
+  String get predefinedRemoteMitsubishiAcName => 'Mitsubishi Electric airco';
+
+  @override
+  String get predefinedRemoteMitsubishiAcDescription =>
+      'PAR-FA32MA afstandsbediening · Mitsubishi136-protocol';
+
+  @override
+  String get acModeLabel => 'Modus';
+
+  @override
+  String get acModeAuto => 'Auto';
+
+  @override
+  String get acModeCool => 'Koelen';
+
+  @override
+  String get acModeHeat => 'Verwarmen';
+
+  @override
+  String get acModeDry => 'Drogen';
+
+  @override
+  String get acModeFan => 'Ventilator';
+
+  @override
+  String get acTemperatureLabel => 'Temperatuur';
+
+  @override
+  String acTemperatureValue(Object value) {
+    return '$value °C';
+  }
+
+  @override
+  String get acTemperatureDown => 'Temperatuur verlagen';
+
+  @override
+  String get acTemperatureUp => 'Temperatuur verhogen';
+
+  @override
+  String get acFanSpeedLabel => 'Ventilatorsnelheid';
+
+  @override
+  String get acFanQuiet => 'Stil';
+
+  @override
+  String get acFanLow => 'Laag';
+
+  @override
+  String get acFanMedium => 'Midden';
+
+  @override
+  String get acFanMax => 'Max';
+
+  @override
+  String get acSwingVLabel => 'Verticale lamellen';
+
+  @override
+  String get acSwingLowest => 'Laagst';
+
+  @override
+  String get acSwingLow => 'Laag';
+
+  @override
+  String get acSwingHigh => 'Hoog';
+
+  @override
+  String get acSwingHighest => 'Hoogst';
+
+  @override
+  String get acSwingAuto => 'Auto';
+
+  @override
+  String get acPowerOn => 'Inschakelen';
+
+  @override
+  String get acPowerOff => 'Uitschakelen';
+
+  @override
+  String get acSendsFullStateHint =>
+      'Elke tik verzendt de volledige aircostatus';
+
+  @override
+  String get acProtocolBadge => 'Mitsubishi136 · 38 kHz';
 }

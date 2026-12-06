@@ -5591,4 +5591,96 @@ class AppLocalizationsTr extends AppLocalizations {
 
   @override
   String get learningDbLoadFailed => 'Kumanda veritabanından yüklenemedi.';
+
+  @override
+  String get predefinedRemotesTitle => 'Hazır kumandalar';
+
+  @override
+  String get predefinedRemotesSubtitle =>
+      'Sıfırdan oluşturmak yerine hazır bir kumandayla başlayın';
+
+  @override
+  String get predefinedRemoteMitsubishiAcName => 'Mitsubishi Electric klima';
+
+  @override
+  String get predefinedRemoteMitsubishiAcDescription =>
+      'PAR-FA32MA kumandası · Mitsubishi136 protokolü';
+
+  @override
+  String get acModeLabel => 'Mod';
+
+  @override
+  String get acModeAuto => 'Otomatik';
+
+  @override
+  String get acModeCool => 'Soğutma';
+
+  @override
+  String get acModeHeat => 'Isıtma';
+
+  @override
+  String get acModeDry => 'Nem alma';
+
+  @override
+  String get acModeFan => 'Fan';
+
+  @override
+  String get acTemperatureLabel => 'Sıcaklık';
+
+  @override
+  String acTemperatureValue(Object value) {
+    return '$value °C';
+  }
+
+  @override
+  String get acTemperatureDown => 'Sıcaklığı azalt';
+
+  @override
+  String get acTemperatureUp => 'Sıcaklığı artır';
+
+  @override
+  String get acFanSpeedLabel => 'Fan hızı';
+
+  @override
+  String get acFanQuiet => 'Sessiz';
+
+  @override
+  String get acFanLow => 'Düşük';
+
+  @override
+  String get acFanMedium => 'Orta';
+
+  @override
+  String get acFanMax => 'Maks';
+
+  @override
+  String get acSwingVLabel => 'Dikey kanat';
+
+  @override
+  String get acSwingLowest => 'En alt';
+
+  @override
+  String get acSwingLow => 'Alt';
+
+  @override
+  String get acSwingHigh => 'Üst';
+
+  @override
+  String get acSwingHighest => 'En üst';
+
+  @override
+  String get acSwingAuto => 'Otomatik';
+
+  @override
+  String get acPowerOn => 'Aç';
+
+  @override
+  String get acPowerOff => 'Kapat';
+
+  @override
+  String get acSendsFullStateHint =>
+      'Her dokunuş klimanın tam durumunu gönderir';
+
+  @override
+  String get acProtocolBadge => 'Mitsubishi136 · 38 kHz';
 }

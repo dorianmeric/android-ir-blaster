@@ -5685,6 +5685,99 @@ class AppLocalizationsPt extends AppLocalizations {
   @override
   String get learningDbLoadFailed =>
       'Não foi possível carregar o comando da base de dados.';
+
+  @override
+  String get predefinedRemotesTitle => 'Comandos predefinidos';
+
+  @override
+  String get predefinedRemotesSubtitle =>
+      'Comece com um comando pronto em vez de criar um de raiz';
+
+  @override
+  String get predefinedRemoteMitsubishiAcName =>
+      'Ar condicionado Mitsubishi Electric';
+
+  @override
+  String get predefinedRemoteMitsubishiAcDescription =>
+      'Comando PAR-FA32MA · protocolo Mitsubishi136';
+
+  @override
+  String get acModeLabel => 'Modo';
+
+  @override
+  String get acModeAuto => 'Automático';
+
+  @override
+  String get acModeCool => 'Arrefecimento';
+
+  @override
+  String get acModeHeat => 'Aquecimento';
+
+  @override
+  String get acModeDry => 'Desumidificação';
+
+  @override
+  String get acModeFan => 'Ventilação';
+
+  @override
+  String get acTemperatureLabel => 'Temperatura';
+
+  @override
+  String acTemperatureValue(Object value) {
+    return '$value °C';
+  }
+
+  @override
+  String get acTemperatureDown => 'Baixar a temperatura';
+
+  @override
+  String get acTemperatureUp => 'Subir a temperatura';
+
+  @override
+  String get acFanSpeedLabel => 'Velocidade da ventoinha';
+
+  @override
+  String get acFanQuiet => 'Silencioso';
+
+  @override
+  String get acFanLow => 'Baixo';
+
+  @override
+  String get acFanMedium => 'Médio';
+
+  @override
+  String get acFanMax => 'Máx.';
+
+  @override
+  String get acSwingVLabel => 'Aleta vertical';
+
+  @override
+  String get acSwingLowest => 'Mais baixo';
+
+  @override
+  String get acSwingLow => 'Baixo';
+
+  @override
+  String get acSwingHigh => 'Alto';
+
+  @override
+  String get acSwingHighest => 'Mais alto';
+
+  @override
+  String get acSwingAuto => 'Auto';
+
+  @override
+  String get acPowerOn => 'Ligar';
+
+  @override
+  String get acPowerOff => 'Desligar';
+
+  @override
+  String get acSendsFullStateHint =>
+      'Cada toque envia o estado completo do ar condicionado';
+
+  @override
+  String get acProtocolBadge => 'Mitsubishi136 · 38 kHz';
 }
 
 /// The translations for Portuguese, as used in Brazil (`pt_BR`).
@@ -11362,4 +11455,97 @@ class AppLocalizationsPtBr extends AppLocalizationsPt {
   @override
   String get learningDbLoadFailed =>
       'Não foi possível carregar o controle do banco de dados.';
+
+  @override
+  String get predefinedRemotesTitle => 'Controles predefinidos';
+
+  @override
+  String get predefinedRemotesSubtitle =>
+      'Comece com um controle pronto em vez de criar um do zero';
+
+  @override
+  String get predefinedRemoteMitsubishiAcName =>
+      'Ar-condicionado Mitsubishi Electric';
+
+  @override
+  String get predefinedRemoteMitsubishiAcDescription =>
+      'Controle PAR-FA32MA · protocolo Mitsubishi136';
+
+  @override
+  String get acModeLabel => 'Modo';
+
+  @override
+  String get acModeAuto => 'Automático';
+
+  @override
+  String get acModeCool => 'Refrigeração';
+
+  @override
+  String get acModeHeat => 'Aquecimento';
+
+  @override
+  String get acModeDry => 'Desumidificação';
+
+  @override
+  String get acModeFan => 'Ventilação';
+
+  @override
+  String get acTemperatureLabel => 'Temperatura';
+
+  @override
+  String acTemperatureValue(Object value) {
+    return '$value °C';
+  }
+
+  @override
+  String get acTemperatureDown => 'Diminuir a temperatura';
+
+  @override
+  String get acTemperatureUp => 'Aumentar a temperatura';
+
+  @override
+  String get acFanSpeedLabel => 'Velocidade do ventilador';
+
+  @override
+  String get acFanQuiet => 'Silencioso';
+
+  @override
+  String get acFanLow => 'Baixo';
+
+  @override
+  String get acFanMedium => 'Médio';
+
+  @override
+  String get acFanMax => 'Máx.';
+
+  @override
+  String get acSwingVLabel => 'Aleta vertical';
+
+  @override
+  String get acSwingLowest => 'Mais baixo';
+
+  @override
+  String get acSwingLow => 'Baixo';
+
+  @override
+  String get acSwingHigh => 'Alto';
+
+  @override
+  String get acSwingHighest => 'Mais alto';
+
+  @override
+  String get acSwingAuto => 'Auto';
+
+  @override
+  String get acPowerOn => 'Ligar';
+
+  @override
+  String get acPowerOff => 'Desligar';
+
+  @override
+  String get acSendsFullStateHint =>
+      'Cada toque envia o estado completo do ar-condicionado';
+
+  @override
+  String get acProtocolBadge => 'Mitsubishi136 · 38 kHz';
 }

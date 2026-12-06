@@ -400,6 +400,23 @@ class _RemoteListState extends State<RemoteList> {
           ModalRoute.of(context)?.isCurrent != true) {
         return;
       }
+      if (draft.templateId != null) {
+        // Template remotes (e.g. the Mitsubishi A/C panel) are ready to use.
+        final Remote templateRemote = draft.toRemote();
+        setState(() {
+          remotes.add(templateRemote);
+        });
+        await writeRemotelist(remotes);
+        notifyRemotesChanged();
+        if (!mounted) return;
+        await Navigator.push(
+          context,
+          MaterialPageRoute(
+            builder: (context) => RemoteView(remote: templateRemote),
+          ),
+        );
+        return;
+      }
       final Remote? newRemote = await Navigator.push<Remote?>(
         context,
         MaterialPageRoute(

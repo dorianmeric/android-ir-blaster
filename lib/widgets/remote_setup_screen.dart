@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:irblaster_controller/l10n/l10n.dart';
+import 'package:irblaster_controller/remotes/predefined_remotes.dart';
 import 'package:irblaster_controller/widgets/remote_editor/remote_editor_draft.dart';
 import 'package:irblaster_controller/utils/remote_grid_layout.dart';
 import 'package:irblaster_controller/widgets/remote_editor/remote_layout_picker.dart';
@@ -44,6 +45,19 @@ class _RemoteSetupScreenState extends State<RemoteSetupScreen> {
         defaultName: name,
         layoutStyle: _layoutStyle,
         gridLayout: _gridLayout,
+      ),
+    );
+  }
+
+  /// Starts from a built-in remote instead of an empty button grid.
+  void _useTemplate(PredefinedRemoteTemplate template) {
+    final l10n = context.l10n;
+    Navigator.of(context).pop(
+      RemoteEditorDraft(
+        name: template.name(l10n),
+        layoutStyle: RemoteLayoutStyle.compact,
+        buttons: template.buildButtons(l10n),
+        templateId: template.id,
       ),
     );
   }
@@ -181,6 +195,56 @@ class _RemoteSetupScreenState extends State<RemoteSetupScreen> {
                       _gridLayout = grid;
                     }),
                   ),
+                ),
+              ),
+              const SizedBox(height: 12),
+              Card(
+                clipBehavior: Clip.antiAlias,
+                child: Column(
+                  crossAxisAlignment: CrossAxisAlignment.start,
+                  children: [
+                    Padding(
+                      padding: const EdgeInsets.fromLTRB(16, 16, 16, 4),
+                      child: Column(
+                        crossAxisAlignment: CrossAxisAlignment.start,
+                        children: [
+                          Text(
+                            l10n.predefinedRemotesTitle,
+                            style: theme.textTheme.titleMedium?.copyWith(
+                              fontWeight: FontWeight.w800,
+                            ),
+                          ),
+                          const SizedBox(height: 4),
+                          Text(
+                            l10n.predefinedRemotesSubtitle,
+                            style: theme.textTheme.bodySmall?.copyWith(
+                              color: cs.onSurface.withValues(alpha: 0.7),
+                              height: 1.3,
+                            ),
+                          ),
+                        ],
+                      ),
+                    ),
+                    for (final template in kPredefinedRemoteTemplates)
+                      ListTile(
+                        leading: CircleAvatar(
+                          backgroundColor:
+                              cs.primaryContainer.withValues(alpha: 0.65),
+                          child: Icon(
+                            template.icon,
+                            color: cs.onPrimaryContainer,
+                          ),
+                        ),
+                        title: Text(
+                          template.name(l10n),
+                          style: const TextStyle(fontWeight: FontWeight.w700),
+                        ),
+                        subtitle: Text(template.description(l10n)),
+                        trailing: const Icon(Icons.add_circle_outline_rounded),
+                        onTap: () => _useTemplate(template),
+                      ),
+                    const SizedBox(height: 8),
+                  ],
                 ),
               ),
             ],

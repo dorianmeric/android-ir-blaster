@@ -5691,4 +5691,97 @@ class AppLocalizationsDe extends AppLocalizations {
   @override
   String get learningDbLoadFailed =>
       'Die Fernbedienung konnte nicht aus der Datenbank geladen werden.';
+
+  @override
+  String get predefinedRemotesTitle => 'Vorgefertigte Fernbedienungen';
+
+  @override
+  String get predefinedRemotesSubtitle =>
+      'Starte mit einer fertigen Fernbedienung, statt eine neue aufzubauen';
+
+  @override
+  String get predefinedRemoteMitsubishiAcName =>
+      'Mitsubishi Electric Klimaanlage';
+
+  @override
+  String get predefinedRemoteMitsubishiAcDescription =>
+      'PAR-FA32MA Fernbedienung · Mitsubishi136-Protokoll';
+
+  @override
+  String get acModeLabel => 'Modus';
+
+  @override
+  String get acModeAuto => 'Auto';
+
+  @override
+  String get acModeCool => 'Kühlen';
+
+  @override
+  String get acModeHeat => 'Heizen';
+
+  @override
+  String get acModeDry => 'Entfeuchten';
+
+  @override
+  String get acModeFan => 'Lüften';
+
+  @override
+  String get acTemperatureLabel => 'Temperatur';
+
+  @override
+  String acTemperatureValue(Object value) {
+    return '$value °C';
+  }
+
+  @override
+  String get acTemperatureDown => 'Temperatur senken';
+
+  @override
+  String get acTemperatureUp => 'Temperatur erhöhen';
+
+  @override
+  String get acFanSpeedLabel => 'Lüfterstufe';
+
+  @override
+  String get acFanQuiet => 'Leise';
+
+  @override
+  String get acFanLow => 'Niedrig';
+
+  @override
+  String get acFanMedium => 'Mittel';
+
+  @override
+  String get acFanMax => 'Max.';
+
+  @override
+  String get acSwingVLabel => 'Vertikale Lamelle';
+
+  @override
+  String get acSwingLowest => 'Tiefste';
+
+  @override
+  String get acSwingLow => 'Tief';
+
+  @override
+  String get acSwingHigh => 'Hoch';
+
+  @override
+  String get acSwingHighest => 'Höchste';
+
+  @override
+  String get acSwingAuto => 'Auto';
+
+  @override
+  String get acPowerOn => 'Einschalten';
+
+  @override
+  String get acPowerOff => 'Ausschalten';
+
+  @override
+  String get acSendsFullStateHint =>
+      'Jedes Tippen sendet den vollständigen Klimastatus';
+
+  @override
+  String get acProtocolBadge => 'Mitsubishi136 · 38 kHz';
 }

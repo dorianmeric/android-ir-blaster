@@ -5675,4 +5675,97 @@ class AppLocalizationsRu extends AppLocalizations {
   @override
   String get learningDbLoadFailed =>
       'Не удалось загрузить пульт из базы данных.';
+
+  @override
+  String get predefinedRemotesTitle => 'Готовые пульты';
+
+  @override
+  String get predefinedRemotesSubtitle =>
+      'Начните с готового пульта вместо создания с нуля';
+
+  @override
+  String get predefinedRemoteMitsubishiAcName =>
+      'Кондиционер Mitsubishi Electric';
+
+  @override
+  String get predefinedRemoteMitsubishiAcDescription =>
+      'Пульт PAR-FA32MA · протокол Mitsubishi136';
+
+  @override
+  String get acModeLabel => 'Режим';
+
+  @override
+  String get acModeAuto => 'Авто';
+
+  @override
+  String get acModeCool => 'Охлаждение';
+
+  @override
+  String get acModeHeat => 'Обогрев';
+
+  @override
+  String get acModeDry => 'Осушение';
+
+  @override
+  String get acModeFan => 'Вентилятор';
+
+  @override
+  String get acTemperatureLabel => 'Температура';
+
+  @override
+  String acTemperatureValue(Object value) {
+    return '$value °C';
+  }
+
+  @override
+  String get acTemperatureDown => 'Понизить температуру';
+
+  @override
+  String get acTemperatureUp => 'Повысить температуру';
+
+  @override
+  String get acFanSpeedLabel => 'Скорость вентилятора';
+
+  @override
+  String get acFanQuiet => 'Тихий';
+
+  @override
+  String get acFanLow => 'Низкая';
+
+  @override
+  String get acFanMedium => 'Средняя';
+
+  @override
+  String get acFanMax => 'Макс.';
+
+  @override
+  String get acSwingVLabel => 'Вертикальная заслонка';
+
+  @override
+  String get acSwingLowest => 'Ниже всего';
+
+  @override
+  String get acSwingLow => 'Низко';
+
+  @override
+  String get acSwingHigh => 'Высоко';
+
+  @override
+  String get acSwingHighest => 'Выше всего';
+
+  @override
+  String get acSwingAuto => 'Авто';
+
+  @override
+  String get acPowerOn => 'Включить';
+
+  @override
+  String get acPowerOff => 'Выключить';
+
+  @override
+  String get acSendsFullStateHint =>
+      'Каждое нажатие отправляет полное состояние кондиционера';
+
+  @override
+  String get acProtocolBadge => 'Mitsubishi136 · 38 kHz';
 }

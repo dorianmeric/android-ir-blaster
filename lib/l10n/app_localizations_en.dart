@@ -5662,4 +5662,95 @@ class AppLocalizationsEn extends AppLocalizations {
   @override
   String get learningDbLoadFailed =>
       'Could not load the remote from the database.';
+
+  @override
+  String get predefinedRemotesTitle => 'Pre-defined remotes';
+
+  @override
+  String get predefinedRemotesSubtitle =>
+      'Start from a ready-made remote instead of building one from scratch';
+
+  @override
+  String get predefinedRemoteMitsubishiAcName => 'Mitsubishi Electric AC';
+
+  @override
+  String get predefinedRemoteMitsubishiAcDescription =>
+      'PAR-FA32MA remote · Mitsubishi136 protocol';
+
+  @override
+  String get acModeLabel => 'Mode';
+
+  @override
+  String get acModeAuto => 'Auto';
+
+  @override
+  String get acModeCool => 'Cool';
+
+  @override
+  String get acModeHeat => 'Heat';
+
+  @override
+  String get acModeDry => 'Dry';
+
+  @override
+  String get acModeFan => 'Fan';
+
+  @override
+  String get acTemperatureLabel => 'Temperature';
+
+  @override
+  String acTemperatureValue(Object value) {
+    return '$value °C';
+  }
+
+  @override
+  String get acTemperatureDown => 'Decrease temperature';
+
+  @override
+  String get acTemperatureUp => 'Increase temperature';
+
+  @override
+  String get acFanSpeedLabel => 'Fan speed';
+
+  @override
+  String get acFanQuiet => 'Quiet';
+
+  @override
+  String get acFanLow => 'Low';
+
+  @override
+  String get acFanMedium => 'Medium';
+
+  @override
+  String get acFanMax => 'Max';
+
+  @override
+  String get acSwingVLabel => 'Vertical swing';
+
+  @override
+  String get acSwingLowest => 'Lowest';
+
+  @override
+  String get acSwingLow => 'Low';
+
+  @override
+  String get acSwingHigh => 'High';
+
+  @override
+  String get acSwingHighest => 'Highest';
+
+  @override
+  String get acSwingAuto => 'Auto';
+
+  @override
+  String get acPowerOn => 'Turn on';
+
+  @override
+  String get acPowerOff => 'Turn off';
+
+  @override
+  String get acSendsFullStateHint => 'Each tap sends the full A/C state';
+
+  @override
+  String get acProtocolBadge => 'Mitsubishi136 · 38 kHz';
 }

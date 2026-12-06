@@ -10,6 +10,7 @@ class RemoteEditorDraft {
     required this.layoutStyle,
     required List<IRButton> buttons,
     this.gridLayout,
+    this.templateId,
   })  : buttons = List<IRButton>.from(buttons),
         _initialName = name,
         _initialLayoutStyle = layoutStyle,
@@ -20,11 +21,13 @@ class RemoteEditorDraft {
     required String defaultName,
     RemoteLayoutStyle layoutStyle = RemoteLayoutStyle.compact,
     RemoteGridLayout? gridLayout,
+    String? templateId,
   }) {
     return RemoteEditorDraft(
       name: defaultName,
       layoutStyle: layoutStyle,
       gridLayout: gridLayout,
+      templateId: templateId,
       buttons: const <IRButton>[],
     );
   }
@@ -40,10 +43,15 @@ class RemoteEditorDraft {
               : RemoteLayoutStyle.compact,
       buttons: remote.buttons,
       gridLayout: remote.resolvedGridLayout,
+      templateId: remote.templateId,
     );
   }
 
   final int? remoteId;
+
+  /// Set for template remotes (e.g. the Mitsubishi A/C panel remote).
+  final String? templateId;
+
   final String _initialName;
   final RemoteLayoutStyle _initialLayoutStyle;
   final RemoteGridLayout? _initialGridLayout;
@@ -76,6 +84,7 @@ class RemoteEditorDraft {
       layoutStyle: layoutStyle,
       buttons: buttons,
       gridLayout: gridLayout,
+      templateId: templateId,
     );
   }
 
@@ -84,6 +93,7 @@ class RemoteEditorDraft {
       id: remoteId,
       name: name,
       buttons: List<IRButton>.from(buttons),
+      templateId: templateId,
       useNewStyle: useNewStyle,
       gridLayout: layoutStyle == RemoteLayoutStyle.custom
           ? (gridLayout ?? RemoteGridLayout(columns: 3))

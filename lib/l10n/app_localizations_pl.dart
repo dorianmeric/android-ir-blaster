@@ -5725,4 +5725,97 @@ class AppLocalizationsPl extends AppLocalizations {
   @override
   String get learningDbLoadFailed =>
       'Nie udało się wczytać pilota z bazy danych.';
+
+  @override
+  String get predefinedRemotesTitle => 'Gotowe piloty';
+
+  @override
+  String get predefinedRemotesSubtitle =>
+      'Zacznij od gotowego pilota zamiast tworzyć go od zera';
+
+  @override
+  String get predefinedRemoteMitsubishiAcName =>
+      'Klimatyzator Mitsubishi Electric';
+
+  @override
+  String get predefinedRemoteMitsubishiAcDescription =>
+      'Pilot PAR-FA32MA · protokół Mitsubishi136';
+
+  @override
+  String get acModeLabel => 'Tryb';
+
+  @override
+  String get acModeAuto => 'Auto';
+
+  @override
+  String get acModeCool => 'Chłodzenie';
+
+  @override
+  String get acModeHeat => 'Grzanie';
+
+  @override
+  String get acModeDry => 'Osuszanie';
+
+  @override
+  String get acModeFan => 'Wentylator';
+
+  @override
+  String get acTemperatureLabel => 'Temperatura';
+
+  @override
+  String acTemperatureValue(Object value) {
+    return '$value °C';
+  }
+
+  @override
+  String get acTemperatureDown => 'Obniż temperaturę';
+
+  @override
+  String get acTemperatureUp => 'Podnieś temperaturę';
+
+  @override
+  String get acFanSpeedLabel => 'Prędkość wentylatora';
+
+  @override
+  String get acFanQuiet => 'Cichy';
+
+  @override
+  String get acFanLow => 'Niski';
+
+  @override
+  String get acFanMedium => 'Średni';
+
+  @override
+  String get acFanMax => 'Maks.';
+
+  @override
+  String get acSwingVLabel => 'Żaluzja pionowa';
+
+  @override
+  String get acSwingLowest => 'Najniżej';
+
+  @override
+  String get acSwingLow => 'Nisko';
+
+  @override
+  String get acSwingHigh => 'Wysoko';
+
+  @override
+  String get acSwingHighest => 'Najwyżej';
+
+  @override
+  String get acSwingAuto => 'Auto';
+
+  @override
+  String get acPowerOn => 'Włącz';
+
+  @override
+  String get acPowerOff => 'Wyłącz';
+
+  @override
+  String get acSendsFullStateHint =>
+      'Każde dotknięcie wysyła pełny stan klimatyzacji';
+
+  @override
+  String get acProtocolBadge => 'Mitsubishi136 · 38 kHz';
 }

@@ -5338,4 +5338,94 @@ class AppLocalizationsZh extends AppLocalizations {
 
   @override
   String get learningDbLoadFailed => '无法从数据库加载遥控器。';
+
+  @override
+  String get predefinedRemotesTitle => '预置遥控器';
+
+  @override
+  String get predefinedRemotesSubtitle => '从现成的遥控器开始，无需从零创建';
+
+  @override
+  String get predefinedRemoteMitsubishiAcName => '三菱电机空调';
+
+  @override
+  String get predefinedRemoteMitsubishiAcDescription =>
+      'PAR-FA32MA 遥控器 · Mitsubishi136 协议';
+
+  @override
+  String get acModeLabel => '模式';
+
+  @override
+  String get acModeAuto => '自动';
+
+  @override
+  String get acModeCool => '制冷';
+
+  @override
+  String get acModeHeat => '制热';
+
+  @override
+  String get acModeDry => '除湿';
+
+  @override
+  String get acModeFan => '送风';
+
+  @override
+  String get acTemperatureLabel => '温度';
+
+  @override
+  String acTemperatureValue(Object value) {
+    return '$value °C';
+  }
+
+  @override
+  String get acTemperatureDown => '降低温度';
+
+  @override
+  String get acTemperatureUp => '升高温度';
+
+  @override
+  String get acFanSpeedLabel => '风速';
+
+  @override
+  String get acFanQuiet => '静音';
+
+  @override
+  String get acFanLow => '低';
+
+  @override
+  String get acFanMedium => '中';
+
+  @override
+  String get acFanMax => '最大';
+
+  @override
+  String get acSwingVLabel => '垂直导风板';
+
+  @override
+  String get acSwingLowest => '最低';
+
+  @override
+  String get acSwingLow => '低';
+
+  @override
+  String get acSwingHigh => '高';
+
+  @override
+  String get acSwingHighest => '最高';
+
+  @override
+  String get acSwingAuto => '自动';
+
+  @override
+  String get acPowerOn => '开启';
+
+  @override
+  String get acPowerOff => '关闭';
+
+  @override
+  String get acSendsFullStateHint => '每次点击都会发送完整的空调状态';
+
+  @override
+  String get acProtocolBadge => 'Mitsubishi136 · 38 kHz';
 }

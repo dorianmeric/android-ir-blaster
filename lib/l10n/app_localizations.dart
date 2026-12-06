@@ -10027,6 +10027,180 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Could not load the remote from the database.'**
   String get learningDbLoadFailed;
+
+  /// No description provided for @predefinedRemotesTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Pre-defined remotes'**
+  String get predefinedRemotesTitle;
+
+  /// No description provided for @predefinedRemotesSubtitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Start from a ready-made remote instead of building one from scratch'**
+  String get predefinedRemotesSubtitle;
+
+  /// No description provided for @predefinedRemoteMitsubishiAcName.
+  ///
+  /// In en, this message translates to:
+  /// **'Mitsubishi Electric AC'**
+  String get predefinedRemoteMitsubishiAcName;
+
+  /// No description provided for @predefinedRemoteMitsubishiAcDescription.
+  ///
+  /// In en, this message translates to:
+  /// **'PAR-FA32MA remote · Mitsubishi136 protocol'**
+  String get predefinedRemoteMitsubishiAcDescription;
+
+  /// No description provided for @acModeLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Mode'**
+  String get acModeLabel;
+
+  /// No description provided for @acModeAuto.
+  ///
+  /// In en, this message translates to:
+  /// **'Auto'**
+  String get acModeAuto;
+
+  /// No description provided for @acModeCool.
+  ///
+  /// In en, this message translates to:
+  /// **'Cool'**
+  String get acModeCool;
+
+  /// No description provided for @acModeHeat.
+  ///
+  /// In en, this message translates to:
+  /// **'Heat'**
+  String get acModeHeat;
+
+  /// No description provided for @acModeDry.
+  ///
+  /// In en, this message translates to:
+  /// **'Dry'**
+  String get acModeDry;
+
+  /// No description provided for @acModeFan.
+  ///
+  /// In en, this message translates to:
+  /// **'Fan'**
+  String get acModeFan;
+
+  /// No description provided for @acTemperatureLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Temperature'**
+  String get acTemperatureLabel;
+
+  /// No description provided for @acTemperatureValue.
+  ///
+  /// In en, this message translates to:
+  /// **'{value} °C'**
+  String acTemperatureValue(Object value);
+
+  /// No description provided for @acTemperatureDown.
+  ///
+  /// In en, this message translates to:
+  /// **'Decrease temperature'**
+  String get acTemperatureDown;
+
+  /// No description provided for @acTemperatureUp.
+  ///
+  /// In en, this message translates to:
+  /// **'Increase temperature'**
+  String get acTemperatureUp;
+
+  /// No description provided for @acFanSpeedLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Fan speed'**
+  String get acFanSpeedLabel;
+
+  /// No description provided for @acFanQuiet.
+  ///
+  /// In en, this message translates to:
+  /// **'Quiet'**
+  String get acFanQuiet;
+
+  /// No description provided for @acFanLow.
+  ///
+  /// In en, this message translates to:
+  /// **'Low'**
+  String get acFanLow;
+
+  /// No description provided for @acFanMedium.
+  ///
+  /// In en, this message translates to:
+  /// **'Medium'**
+  String get acFanMedium;
+
+  /// No description provided for @acFanMax.
+  ///
+  /// In en, this message translates to:
+  /// **'Max'**
+  String get acFanMax;
+
+  /// No description provided for @acSwingVLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Vertical swing'**
+  String get acSwingVLabel;
+
+  /// No description provided for @acSwingLowest.
+  ///
+  /// In en, this message translates to:
+  /// **'Lowest'**
+  String get acSwingLowest;
+
+  /// No description provided for @acSwingLow.
+  ///
+  /// In en, this message translates to:
+  /// **'Low'**
+  String get acSwingLow;
+
+  /// No description provided for @acSwingHigh.
+  ///
+  /// In en, this message translates to:
+  /// **'High'**
+  String get acSwingHigh;
+
+  /// No description provided for @acSwingHighest.
+  ///
+  /// In en, this message translates to:
+  /// **'Highest'**
+  String get acSwingHighest;
+
+  /// No description provided for @acSwingAuto.
+  ///
+  /// In en, this message translates to:
+  /// **'Auto'**
+  String get acSwingAuto;
+
+  /// No description provided for @acPowerOn.
+  ///
+  /// In en, this message translates to:
+  /// **'Turn on'**
+  String get acPowerOn;
+
+  /// No description provided for @acPowerOff.
+  ///
+  /// In en, this message translates to:
+  /// **'Turn off'**
+  String get acPowerOff;
+
+  /// No description provided for @acSendsFullStateHint.
+  ///
+  /// In en, this message translates to:
+  /// **'Each tap sends the full A/C state'**
+  String get acSendsFullStateHint;
+
+  /// No description provided for @acProtocolBadge.
+  ///
+  /// In en, this message translates to:
+  /// **'Mitsubishi136 · 38 kHz'**
+  String get acProtocolBadge;
 }
 
 class _AppLocalizationsDelegate

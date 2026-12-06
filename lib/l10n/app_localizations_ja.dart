@@ -5427,4 +5427,94 @@ class AppLocalizationsJa extends AppLocalizations {
 
   @override
   String get learningDbLoadFailed => 'データベースからリモコンを読み込めませんでした。';
+
+  @override
+  String get predefinedRemotesTitle => 'プリセットリモコン';
+
+  @override
+  String get predefinedRemotesSubtitle => 'ゼロから作らず、既成のリモコンから始めます';
+
+  @override
+  String get predefinedRemoteMitsubishiAcName => '三菱電機 エアコン';
+
+  @override
+  String get predefinedRemoteMitsubishiAcDescription =>
+      'PAR-FA32MA リモコン · Mitsubishi136 プロトコル';
+
+  @override
+  String get acModeLabel => 'モード';
+
+  @override
+  String get acModeAuto => '自動';
+
+  @override
+  String get acModeCool => '冷房';
+
+  @override
+  String get acModeHeat => '暖房';
+
+  @override
+  String get acModeDry => '除湿';
+
+  @override
+  String get acModeFan => '送風';
+
+  @override
+  String get acTemperatureLabel => '温度';
+
+  @override
+  String acTemperatureValue(Object value) {
+    return '$value °C';
+  }
+
+  @override
+  String get acTemperatureDown => '温度を下げる';
+
+  @override
+  String get acTemperatureUp => '温度を上げる';
+
+  @override
+  String get acFanSpeedLabel => '風量';
+
+  @override
+  String get acFanQuiet => '静音';
+
+  @override
+  String get acFanLow => '弱';
+
+  @override
+  String get acFanMedium => '中';
+
+  @override
+  String get acFanMax => '最大';
+
+  @override
+  String get acSwingVLabel => '上下スイング';
+
+  @override
+  String get acSwingLowest => '最下';
+
+  @override
+  String get acSwingLow => '下';
+
+  @override
+  String get acSwingHigh => '上';
+
+  @override
+  String get acSwingHighest => '最上';
+
+  @override
+  String get acSwingAuto => '自動';
+
+  @override
+  String get acPowerOn => '電源オン';
+
+  @override
+  String get acPowerOff => '電源オフ';
+
+  @override
+  String get acSendsFullStateHint => 'タップするたびにエアコンの全状態を送信します';
+
+  @override
+  String get acProtocolBadge => 'Mitsubishi136 · 38 kHz';
 }

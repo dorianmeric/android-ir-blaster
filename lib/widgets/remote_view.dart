@@ -15,6 +15,7 @@ import 'package:irblaster_controller/state/device_controls_prefs.dart';
 import 'package:irblaster_controller/state/home_button_widget_prefs.dart';
 import 'package:irblaster_controller/state/quick_settings_prefs.dart';
 import 'package:irblaster_controller/state/remote_display_prefs.dart';
+import 'package:irblaster_controller/remotes/predefined_remotes.dart';
 import 'package:irblaster_controller/state/remotes_state.dart';
 import 'package:irblaster_controller/utils/button_color_accessibility.dart';
 import 'package:irblaster_controller/utils/ir.dart';
@@ -22,6 +23,7 @@ import 'package:irblaster_controller/utils/ir_transmitter_platform.dart';
 import 'package:irblaster_controller/utils/remote.dart';
 import 'package:irblaster_controller/widgets/create_button.dart';
 import 'package:irblaster_controller/widgets/ir_waveform_view.dart';
+import 'package:irblaster_controller/widgets/mitsubishi_ac_panel.dart';
 import 'package:irblaster_controller/widgets/quick_tile_chooser.dart';
 import 'package:irblaster_controller/widgets/remote_editor/remote_editor_draft.dart';
 import 'package:irblaster_controller/widgets/remote_editor/remote_custom_grid.dart';
@@ -62,6 +64,10 @@ class RemoteViewState extends State<RemoteView> {
   final RemoteDisplayController _display = RemoteDisplayController.instance;
 
   late Remote _remote;
+
+  /// Non-null when this remote is a built-in template (e.g. Mitsubishi A/C).
+  PredefinedRemoteTemplate? get _template =>
+      predefinedRemoteTemplateForId(_remote.templateId);
 
   static const Duration _kLoopInterval = Duration(milliseconds: 250);
   Timer? _loopTimer;
@@ -470,6 +476,20 @@ class RemoteViewState extends State<RemoteView> {
         await QuickSettingsPrefs.removeButtonReferences(button.id);
       }
     }
+  }
+
+  /// Stores the A/C state carried by [button] so it survives restarts and
+  /// keeps sharing/export in sync with the panel.
+  Future<void> _applyAcStateButton(IRButton button) async {
+    if (!mounted) return;
+    setState(() {
+      if (_remote.buttons.isEmpty) {
+        _remote.buttons.add(button);
+      } else {
+        _remote.buttons[0] = button;
+      }
+    });
+    await _persistRemote();
   }
 
   Future<void> _editRemote() async {
@@ -1024,14 +1044,15 @@ class RemoteViewState extends State<RemoteView> {
                               ),
                               const SizedBox(height: 2),
                               Text(
-                                context.l10n.remoteLayoutSummary(
-                                  _remote.buttons.length,
-                                  _remote.gridLayout != null
-                                      ? context.l10n.layoutCustom
-                                      : _remote.useNewStyle
-                                      ? context.l10n.layoutComfort
-                                      : context.l10n.layoutCompact,
-                                ),
+                                _template?.protocolLabel ??
+                                    context.l10n.remoteLayoutSummary(
+                                      _remote.buttons.length,
+                                      _remote.gridLayout != null
+                                          ? context.l10n.layoutCustom
+                                          : _remote.useNewStyle
+                                          ? context.l10n.layoutComfort
+                                          : context.l10n.layoutCompact,
+                                    ),
                                 style: theme.textTheme.bodySmall?.copyWith(
                                   color: cs.onSurface.withValues(alpha: 0.7),
                                   fontWeight: FontWeight.w600,
@@ -1084,18 +1105,19 @@ class RemoteViewState extends State<RemoteView> {
                       },
                     ),
                     const Divider(height: 0),
-                    ListTile(
-                      contentPadding: EdgeInsets.zero,
-                      leading: const Icon(Icons.edit_outlined),
-                      title: Text(context.l10n.editRemote),
-                      subtitle: Text(context.l10n.editRemoteActionsSubtitle),
-                      trailing: const Icon(Icons.chevron_right_rounded),
-                      onTap: () {
-                        Navigator.of(ctx).pop();
-                        Future.microtask(_editRemote);
-                      },
-                    ),
-                    const Divider(height: 0),
+                    if (_template == null)
+                      ListTile(
+                        contentPadding: EdgeInsets.zero,
+                        leading: const Icon(Icons.edit_outlined),
+                        title: Text(context.l10n.editRemote),
+                        subtitle: Text(context.l10n.editRemoteActionsSubtitle),
+                        trailing: const Icon(Icons.chevron_right_rounded),
+                        onTap: () {
+                          Navigator.of(ctx).pop();
+                          Future.microtask(_editRemote);
+                        },
+                      ),
+                    if (_template == null) const Divider(height: 0),
                     ListTile(
                       contentPadding: EdgeInsets.zero,
                       leading: Icon(Icons.delete_outline, color: cs.error),
@@ -1640,8 +1662,11 @@ class RemoteViewState extends State<RemoteView> {
     final cs = theme.colorScheme;
 
     final bool useNewStyle = _remote.useNewStyle;
+    final PredefinedRemoteTemplate? template = _template;
     final int count = _remote.buttons.length;
-    final countLabel = context.l10n.remoteButtonCountSummary(count);
+    final countLabel = template != null
+        ? template.description(context.l10n)
+        : context.l10n.remoteButtonCountSummary(count);
     final countStyle = theme.textTheme.labelSmall!.copyWith(
       color: cs.onSurface.withValues(alpha: 0.65),
       fontWeight: FontWeight.w600,
@@ -1695,22 +1720,25 @@ class RemoteViewState extends State<RemoteView> {
               onPressed: () => _stopLoop(silent: false),
               icon: Icon(Icons.stop_circle_rounded, color: cs.error),
             ),
-          IconButton(
-            tooltip:
-                _remote.gridLayout != null ? context.l10n.layoutArrange :
-                _reorderMode ? context.l10n.done : context.l10n.reorderButtons,
-            onPressed: () {
-              if (_remote.gridLayout != null) {
-                _editRemote();
-                return;
-              }
-              setState(() => _reorderMode = !_reorderMode);
-              Haptics.selectionClick();
-            },
-            icon: Icon(_reorderMode
-                ? Icons.check_rounded
-                : Icons.drag_indicator_rounded),
-          ),
+          if (template == null)
+            IconButton(
+              tooltip: _remote.gridLayout != null
+                  ? context.l10n.layoutArrange
+                  : _reorderMode
+                      ? context.l10n.done
+                      : context.l10n.reorderButtons,
+              onPressed: () {
+                if (_remote.gridLayout != null) {
+                  _editRemote();
+                  return;
+                }
+                setState(() => _reorderMode = !_reorderMode);
+                Haptics.selectionClick();
+              },
+              icon: Icon(_reorderMode
+                  ? Icons.check_rounded
+                  : Icons.drag_indicator_rounded),
+            ),
           IconButton(
             tooltip: context.l10n.manageRemote,
             onPressed: _openRemoteActionsSheet,
@@ -1739,7 +1767,15 @@ class RemoteViewState extends State<RemoteView> {
               Expanded(
                 child: Transform.rotate(
                   angle: _rotate180 ? 3.1415926535897932 : 0.0,
-                  child: count == 0
+                  child: template != null
+                      ? MitsubishiAcPanel(
+                          remoteName: _remote.name,
+                          button: _remote.buttons.isEmpty
+                              ? null
+                              : _remote.buttons.first,
+                          onButtonUpdated: _applyAcStateButton,
+                        )
+                      : count == 0
                       ? _EmptyRemoteState(onManage: _openRemoteActionsSheet)
                       : _remote.gridLayout != null
                           ? _buildCustomGrid()

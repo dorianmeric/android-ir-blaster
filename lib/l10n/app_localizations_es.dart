@@ -5683,4 +5683,97 @@ class AppLocalizationsEs extends AppLocalizations {
   @override
   String get learningDbLoadFailed =>
       'No se pudo cargar el mando desde la base de datos.';
+
+  @override
+  String get predefinedRemotesTitle => 'Mandos predefinidos';
+
+  @override
+  String get predefinedRemotesSubtitle =>
+      'Empieza con un mando ya preparado en lugar de crearlo desde cero';
+
+  @override
+  String get predefinedRemoteMitsubishiAcName =>
+      'Aire acondicionado Mitsubishi Electric';
+
+  @override
+  String get predefinedRemoteMitsubishiAcDescription =>
+      'Mando PAR-FA32MA · protocolo Mitsubishi136';
+
+  @override
+  String get acModeLabel => 'Modo';
+
+  @override
+  String get acModeAuto => 'Automático';
+
+  @override
+  String get acModeCool => 'Frío';
+
+  @override
+  String get acModeHeat => 'Calor';
+
+  @override
+  String get acModeDry => 'Seco';
+
+  @override
+  String get acModeFan => 'Ventilador';
+
+  @override
+  String get acTemperatureLabel => 'Temperatura';
+
+  @override
+  String acTemperatureValue(Object value) {
+    return '$value °C';
+  }
+
+  @override
+  String get acTemperatureDown => 'Bajar la temperatura';
+
+  @override
+  String get acTemperatureUp => 'Subir la temperatura';
+
+  @override
+  String get acFanSpeedLabel => 'Velocidad del ventilador';
+
+  @override
+  String get acFanQuiet => 'Silencioso';
+
+  @override
+  String get acFanLow => 'Bajo';
+
+  @override
+  String get acFanMedium => 'Medio';
+
+  @override
+  String get acFanMax => 'Máx.';
+
+  @override
+  String get acSwingVLabel => 'Aleta vertical';
+
+  @override
+  String get acSwingLowest => 'Mínima';
+
+  @override
+  String get acSwingLow => 'Baja';
+
+  @override
+  String get acSwingHigh => 'Alta';
+
+  @override
+  String get acSwingHighest => 'Máxima';
+
+  @override
+  String get acSwingAuto => 'Auto';
+
+  @override
+  String get acPowerOn => 'Encender';
+
+  @override
+  String get acPowerOff => 'Apagar';
+
+  @override
+  String get acSendsFullStateHint =>
+      'Cada pulsación envía el estado completo del aire';
+
+  @override
+  String get acProtocolBadge => 'Mitsubishi136 · 38 kHz';
 }

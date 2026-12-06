@@ -5608,4 +5608,97 @@ class AppLocalizationsMs extends AppLocalizations {
   @override
   String get learningDbLoadFailed =>
       'Tidak dapat memuatkan alat kawalan jauh daripada pangkalan data.';
+
+  @override
+  String get predefinedRemotesTitle => 'Alat kawalan siap sedia';
+
+  @override
+  String get predefinedRemotesSubtitle =>
+      'Mulakan dengan alat kawalan sedia ada dan bukan membina dari awal';
+
+  @override
+  String get predefinedRemoteMitsubishiAcName =>
+      'Penghawa dingin Mitsubishi Electric';
+
+  @override
+  String get predefinedRemoteMitsubishiAcDescription =>
+      'Alat kawalan PAR-FA32MA · protokol Mitsubishi136';
+
+  @override
+  String get acModeLabel => 'Mod';
+
+  @override
+  String get acModeAuto => 'Auto';
+
+  @override
+  String get acModeCool => 'Sejuk';
+
+  @override
+  String get acModeHeat => 'Panas';
+
+  @override
+  String get acModeDry => 'Kering';
+
+  @override
+  String get acModeFan => 'Kipas';
+
+  @override
+  String get acTemperatureLabel => 'Suhu';
+
+  @override
+  String acTemperatureValue(Object value) {
+    return '$value °C';
+  }
+
+  @override
+  String get acTemperatureDown => 'Turunkan suhu';
+
+  @override
+  String get acTemperatureUp => 'Naikkan suhu';
+
+  @override
+  String get acFanSpeedLabel => 'Kelajuan kipas';
+
+  @override
+  String get acFanQuiet => 'Senyap';
+
+  @override
+  String get acFanLow => 'Rendah';
+
+  @override
+  String get acFanMedium => 'Sederhana';
+
+  @override
+  String get acFanMax => 'Maks';
+
+  @override
+  String get acSwingVLabel => 'Swing menegak';
+
+  @override
+  String get acSwingLowest => 'Paling bawah';
+
+  @override
+  String get acSwingLow => 'Bawah';
+
+  @override
+  String get acSwingHigh => 'Atas';
+
+  @override
+  String get acSwingHighest => 'Paling atas';
+
+  @override
+  String get acSwingAuto => 'Auto';
+
+  @override
+  String get acPowerOn => 'Hidupkan';
+
+  @override
+  String get acPowerOff => 'Matikan';
+
+  @override
+  String get acSendsFullStateHint =>
+      'Setiap ketikan menghantar status penghawa dingin penuh';
+
+  @override
+  String get acProtocolBadge => 'Mitsubishi136 · 38 kHz';
 }

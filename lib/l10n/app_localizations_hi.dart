@@ -5609,4 +5609,95 @@ class AppLocalizationsHi extends AppLocalizations {
 
   @override
   String get learningDbLoadFailed => 'डेटाबेस से रिमोट लोड नहीं हो सका।';
+
+  @override
+  String get predefinedRemotesTitle => 'पूर्व-निर्धारित रिमोट';
+
+  @override
+  String get predefinedRemotesSubtitle =>
+      'शून्य से बनाने के बजाय तैयार रिमोट से शुरू करें';
+
+  @override
+  String get predefinedRemoteMitsubishiAcName => 'मित्सुबिशी इलेक्ट्रिक एसी';
+
+  @override
+  String get predefinedRemoteMitsubishiAcDescription =>
+      'PAR-FA32MA रिमोट · Mitsubishi136 प्रोटोकॉल';
+
+  @override
+  String get acModeLabel => 'मोड';
+
+  @override
+  String get acModeAuto => 'ऑटो';
+
+  @override
+  String get acModeCool => 'कूल';
+
+  @override
+  String get acModeHeat => 'हीट';
+
+  @override
+  String get acModeDry => 'ड्राई';
+
+  @override
+  String get acModeFan => 'फैन';
+
+  @override
+  String get acTemperatureLabel => 'तापमान';
+
+  @override
+  String acTemperatureValue(Object value) {
+    return '$value °C';
+  }
+
+  @override
+  String get acTemperatureDown => 'तापमान घटाएँ';
+
+  @override
+  String get acTemperatureUp => 'तापमान बढ़ाएँ';
+
+  @override
+  String get acFanSpeedLabel => 'फैन गति';
+
+  @override
+  String get acFanQuiet => 'शांत';
+
+  @override
+  String get acFanLow => 'कम';
+
+  @override
+  String get acFanMedium => 'मध्यम';
+
+  @override
+  String get acFanMax => 'अधिकतम';
+
+  @override
+  String get acSwingVLabel => 'वर्टिकल स्विंग';
+
+  @override
+  String get acSwingLowest => 'सबसे नीचे';
+
+  @override
+  String get acSwingLow => 'नीचे';
+
+  @override
+  String get acSwingHigh => 'ऊपर';
+
+  @override
+  String get acSwingHighest => 'सबसे ऊपर';
+
+  @override
+  String get acSwingAuto => 'ऑटो';
+
+  @override
+  String get acPowerOn => 'चालू करें';
+
+  @override
+  String get acPowerOff => 'बंद करें';
+
+  @override
+  String get acSendsFullStateHint => 'हर टैप पूरा एसी स्टेट भेजता है';
+
+  @override
+  String get acProtocolBadge => 'Mitsubishi136 · 38 kHz';
 }

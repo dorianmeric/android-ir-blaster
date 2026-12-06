@@ -5550,4 +5550,95 @@ class AppLocalizationsTh extends AppLocalizations {
 
   @override
   String get learningDbLoadFailed => 'โหลดรีโมตจากฐานข้อมูลไม่ได้';
+
+  @override
+  String get predefinedRemotesTitle => 'รีโมตสำเร็จรูป';
+
+  @override
+  String get predefinedRemotesSubtitle =>
+      'เริ่มจากรีโมตที่พร้อมใช้แทนการสร้างใหม่ทั้งหมด';
+
+  @override
+  String get predefinedRemoteMitsubishiAcName => 'แอร์ Mitsubishi Electric';
+
+  @override
+  String get predefinedRemoteMitsubishiAcDescription =>
+      'รีโมต PAR-FA32MA · โปรโตคอล Mitsubishi136';
+
+  @override
+  String get acModeLabel => 'โหมด';
+
+  @override
+  String get acModeAuto => 'อัตโนมัติ';
+
+  @override
+  String get acModeCool => 'เย็น';
+
+  @override
+  String get acModeHeat => 'ร้อน';
+
+  @override
+  String get acModeDry => 'ลดความชื้น';
+
+  @override
+  String get acModeFan => 'พัดลม';
+
+  @override
+  String get acTemperatureLabel => 'อุณหภูมิ';
+
+  @override
+  String acTemperatureValue(Object value) {
+    return '$value °C';
+  }
+
+  @override
+  String get acTemperatureDown => 'ลดอุณหภูมิ';
+
+  @override
+  String get acTemperatureUp => 'เพิ่มอุณหภูมิ';
+
+  @override
+  String get acFanSpeedLabel => 'ความเร็วพัดลม';
+
+  @override
+  String get acFanQuiet => 'เงียบ';
+
+  @override
+  String get acFanLow => 'ต่ำ';
+
+  @override
+  String get acFanMedium => 'ปานกลาง';
+
+  @override
+  String get acFanMax => 'สูงสุด';
+
+  @override
+  String get acSwingVLabel => 'สวิงแนวตั้ง';
+
+  @override
+  String get acSwingLowest => 'ต่ำสุด';
+
+  @override
+  String get acSwingLow => 'ต่ำ';
+
+  @override
+  String get acSwingHigh => 'สูง';
+
+  @override
+  String get acSwingHighest => 'สูงสุด';
+
+  @override
+  String get acSwingAuto => 'อัตโนมัติ';
+
+  @override
+  String get acPowerOn => 'เปิด';
+
+  @override
+  String get acPowerOff => 'ปิด';
+
+  @override
+  String get acSendsFullStateHint => 'ทุกการแตะจะส่งสถานะแอร์ทั้งหมด';
+
+  @override
+  String get acProtocolBadge => 'Mitsubishi136 · 38 kHz';
 }

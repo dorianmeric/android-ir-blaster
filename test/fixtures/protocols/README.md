@@ -1,6 +1,6 @@
 # Protocol wire-format audit
 
-The regression suite covers all 29 implemented encoders, the 23 protocols in
+The regression suite covers all 30 implemented encoders, the 23 protocols in
 the bundled database, and every bit declared meaningful by the smart finder.
 This is a software wire-format check, **not a guarantee of hardware compatibility**.
 
@@ -17,6 +17,12 @@ Reproduce its numeric pattern with:
 java -jar IrpTransmogrifier-1.2.14-jar-with-dependencies.jar render \
   -R --number-repeats <referenceRepeats> -n <referenceParameters> <reference>
 ```
+
+Mitsubishi136's vector is not an IRP render: it is the known-good
+`IRMitsubishi136::stateReset()` payload (`23 CB 26 21 00 40 C2 C7 04` plus its
+inverted checksum) rendered with the `sendMitsubishi136` timings from
+[IRremoteESP8266](https://github.com/crankyoldgit/IRremoteESP8266/blob/master/src/ir_Mitsubishi.cpp)
+(3324/1474 header, 467 mark, 1137/351 spaces, 100000 gap).
 
 RCC2026's main-frame vector is constructed independently from the
 [Flipper NEC42 field layout](https://github.com/flipperdevices/flipperzero-firmware/blob/dev/lib/infrared/encoder_decoder/nec/infrared_encoder_nec.c):
@@ -42,6 +48,7 @@ RAW is tested as a passthrough contract, not as a decoded protocol.
 | Kaseikyo | Panasonic-compatible vendor example; field packing also checked against [Flipper's encoder](https://github.com/flipperdevices/flipperzero-firmware/blob/dev/lib/infrared/encoder_decoder/kaseikyo/infrared_encoder_kaseikyo.c) |
 | SONY12, SONY15, SONY20 | Corresponding IRP; three frames |
 | Thomson7 | Thomson7 with internal toggle |
+| Mitsubishi136 | IRremoteESP8266 `IRMitsubishi136` state layout and `sendMitsubishi136` timings; vector is the library's known-good reset state |
 | XSAT | Proton-family capture: separate field delimiter and stop mark |
 | RAW | Exact durations/carrier; odd trailing mark receives a space |
 

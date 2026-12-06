@@ -134,6 +134,10 @@ class Remote {
   bool useNewStyle;
   RemoteGridLayout? gridLayout;
 
+  /// Non-null when the remote was created from a built-in template
+  /// (e.g. an air-conditioner panel) instead of a hand-built button grid.
+  final String? templateId;
+
   RemoteGridLayout? get resolvedGridLayout =>
       gridLayout?.reconcile(buttons.map((button) => button.id));
 
@@ -149,6 +153,7 @@ class Remote {
     required this.name,
     this.useNewStyle = false,
     this.gridLayout,
+    this.templateId,
   }) : id = id ?? _nextId++;
 
   Map<String, dynamic> toJson() => {
@@ -157,9 +162,11 @@ class Remote {
         'name': name,
         'useNewStyle': useNewStyle,
         if (gridLayout != null) 'gridLayout': resolvedGridLayout!.toJson(),
+        if (templateId != null) 'templateId': templateId,
       };
 
   factory Remote.fromJson(Map<String, dynamic> json) {
+    final rawTemplateId = (json['templateId'] as String?)?.trim();
     return Remote(
       id: json['id'] is int ? json['id'] as int : int.tryParse('${json['id']}'),
       buttons: (json['buttons'] as List<dynamic>? ?? const [])
@@ -169,6 +176,8 @@ class Remote {
       name: (json['name'] as String?) ?? '',
       useNewStyle: (json['useNewStyle'] as bool?) ?? false,
       gridLayout: RemoteGridLayout.fromJson(json['gridLayout']),
+      templateId:
+          (rawTemplateId == null || rawTemplateId.isEmpty) ? null : rawTemplateId,
     );
   }
 }

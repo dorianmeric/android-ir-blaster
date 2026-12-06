@@ -5683,4 +5683,97 @@ class AppLocalizationsIt extends AppLocalizations {
   @override
   String get learningDbLoadFailed =>
       'Impossibile caricare il telecomando dal database.';
+
+  @override
+  String get predefinedRemotesTitle => 'Telecomandi predefiniti';
+
+  @override
+  String get predefinedRemotesSubtitle =>
+      'Parti da un telecomando già pronto invece di crearne uno da zero';
+
+  @override
+  String get predefinedRemoteMitsubishiAcName =>
+      'Climatizzatore Mitsubishi Electric';
+
+  @override
+  String get predefinedRemoteMitsubishiAcDescription =>
+      'Telecomando PAR-FA32MA · protocollo Mitsubishi136';
+
+  @override
+  String get acModeLabel => 'Modalità';
+
+  @override
+  String get acModeAuto => 'Auto';
+
+  @override
+  String get acModeCool => 'Raffrescamento';
+
+  @override
+  String get acModeHeat => 'Riscaldamento';
+
+  @override
+  String get acModeDry => 'Deumidificazione';
+
+  @override
+  String get acModeFan => 'Ventilazione';
+
+  @override
+  String get acTemperatureLabel => 'Temperatura';
+
+  @override
+  String acTemperatureValue(Object value) {
+    return '$value °C';
+  }
+
+  @override
+  String get acTemperatureDown => 'Riduci la temperatura';
+
+  @override
+  String get acTemperatureUp => 'Aumenta la temperatura';
+
+  @override
+  String get acFanSpeedLabel => 'Velocità ventola';
+
+  @override
+  String get acFanQuiet => 'Silenzioso';
+
+  @override
+  String get acFanLow => 'Bassa';
+
+  @override
+  String get acFanMedium => 'Media';
+
+  @override
+  String get acFanMax => 'Max';
+
+  @override
+  String get acSwingVLabel => 'Aletta verticale';
+
+  @override
+  String get acSwingLowest => 'Più bassa';
+
+  @override
+  String get acSwingLow => 'Bassa';
+
+  @override
+  String get acSwingHigh => 'Alta';
+
+  @override
+  String get acSwingHighest => 'Più alta';
+
+  @override
+  String get acSwingAuto => 'Auto';
+
+  @override
+  String get acPowerOn => 'Accendi';
+
+  @override
+  String get acPowerOff => 'Spegni';
+
+  @override
+  String get acSendsFullStateHint =>
+      'Ogni tocco invia lo stato completo del climatizzatore';
+
+  @override
+  String get acProtocolBadge => 'Mitsubishi136 · 38 kHz';
 }

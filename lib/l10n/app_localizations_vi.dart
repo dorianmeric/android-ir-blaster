@@ -5578,4 +5578,96 @@ class AppLocalizationsVi extends AppLocalizations {
   @override
   String get learningDbLoadFailed =>
       'Không thể tải điều khiển từ cơ sở dữ liệu.';
+
+  @override
+  String get predefinedRemotesTitle => 'Điều khiển có sẵn';
+
+  @override
+  String get predefinedRemotesSubtitle =>
+      'Bắt đầu với điều khiển dựng sẵn thay vì tạo mới từ đầu';
+
+  @override
+  String get predefinedRemoteMitsubishiAcName => 'Máy lạnh Mitsubishi Electric';
+
+  @override
+  String get predefinedRemoteMitsubishiAcDescription =>
+      'Điều khiển PAR-FA32MA · giao thức Mitsubishi136';
+
+  @override
+  String get acModeLabel => 'Chế độ';
+
+  @override
+  String get acModeAuto => 'Tự động';
+
+  @override
+  String get acModeCool => 'Làm lạnh';
+
+  @override
+  String get acModeHeat => 'Sưởi';
+
+  @override
+  String get acModeDry => 'Hút ẩm';
+
+  @override
+  String get acModeFan => 'Quạt';
+
+  @override
+  String get acTemperatureLabel => 'Nhiệt độ';
+
+  @override
+  String acTemperatureValue(Object value) {
+    return '$value °C';
+  }
+
+  @override
+  String get acTemperatureDown => 'Giảm nhiệt độ';
+
+  @override
+  String get acTemperatureUp => 'Tăng nhiệt độ';
+
+  @override
+  String get acFanSpeedLabel => 'Tốc độ quạt';
+
+  @override
+  String get acFanQuiet => 'Yên tĩnh';
+
+  @override
+  String get acFanLow => 'Thấp';
+
+  @override
+  String get acFanMedium => 'Trung bình';
+
+  @override
+  String get acFanMax => 'Tối đa';
+
+  @override
+  String get acSwingVLabel => 'Cánh đảo dọc';
+
+  @override
+  String get acSwingLowest => 'Thấp nhất';
+
+  @override
+  String get acSwingLow => 'Thấp';
+
+  @override
+  String get acSwingHigh => 'Cao';
+
+  @override
+  String get acSwingHighest => 'Cao nhất';
+
+  @override
+  String get acSwingAuto => 'Tự động';
+
+  @override
+  String get acPowerOn => 'Bật';
+
+  @override
+  String get acPowerOff => 'Tắt';
+
+  @override
+  String get acSendsFullStateHint =>
+      'Mỗi lần nhấn sẽ gửi toàn bộ trạng thái máy lạnh';
+
+  @override
+  String get acProtocolBadge => 'Mitsubishi136 · 38 kHz';
 }

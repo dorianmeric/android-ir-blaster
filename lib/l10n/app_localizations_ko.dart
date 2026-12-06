@@ -5443,4 +5443,94 @@ class AppLocalizationsKo extends AppLocalizations {
 
   @override
   String get learningDbLoadFailed => '데이터베이스에서 리모컨을 불러올 수 없습니다.';
+
+  @override
+  String get predefinedRemotesTitle => '사전 설정 리모컨';
+
+  @override
+  String get predefinedRemotesSubtitle => '처음부터 만들지 않고 미리 준비된 리모컨으로 시작하세요';
+
+  @override
+  String get predefinedRemoteMitsubishiAcName => '미쓰비시전기 에어컨';
+
+  @override
+  String get predefinedRemoteMitsubishiAcDescription =>
+      'PAR-FA32MA 리모컨 · Mitsubishi136 프로토콜';
+
+  @override
+  String get acModeLabel => '모드';
+
+  @override
+  String get acModeAuto => '자동';
+
+  @override
+  String get acModeCool => '냉방';
+
+  @override
+  String get acModeHeat => '난방';
+
+  @override
+  String get acModeDry => '제습';
+
+  @override
+  String get acModeFan => '송풍';
+
+  @override
+  String get acTemperatureLabel => '온도';
+
+  @override
+  String acTemperatureValue(Object value) {
+    return '$value °C';
+  }
+
+  @override
+  String get acTemperatureDown => '온도 낮추기';
+
+  @override
+  String get acTemperatureUp => '온도 높이기';
+
+  @override
+  String get acFanSpeedLabel => '팬 속도';
+
+  @override
+  String get acFanQuiet => '조용히';
+
+  @override
+  String get acFanLow => '약';
+
+  @override
+  String get acFanMedium => '중';
+
+  @override
+  String get acFanMax => '최대';
+
+  @override
+  String get acSwingVLabel => '상하 바람막이';
+
+  @override
+  String get acSwingLowest => '최하';
+
+  @override
+  String get acSwingLow => '하';
+
+  @override
+  String get acSwingHigh => '상';
+
+  @override
+  String get acSwingHighest => '최상';
+
+  @override
+  String get acSwingAuto => '자동';
+
+  @override
+  String get acPowerOn => '켜기';
+
+  @override
+  String get acPowerOff => '끄기';
+
+  @override
+  String get acSendsFullStateHint => '누를 때마다 에어컨 전체 상태를 전송합니다';
+
+  @override
+  String get acProtocolBadge => 'Mitsubishi136 · 38 kHz';
 }
